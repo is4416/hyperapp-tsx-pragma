@@ -1,11 +1,13 @@
-# hyperapp-jsx-pragma
+# hyperapp-tsx-pragma
 
-This library allows you to write your hyperapp views in JSX.
+This library allows you to write your hyperapp views in TSX.
 
-**_ `my-component.jsx` _**
+Forked from [hyperapp-jsx-pragma](https://github.com/zaceno/hyperapp-jsx-pragma), with TypeScript definitions and improved child handling.
 
-```jsx
-import h from 'hyperapp-jsx-pragma'
+**_ `my-component.tsx` _**
+
+```tsx
+import h from 'hyperapp-tsx-pragma'
 
 export default props => (
     <div>
@@ -13,32 +15,3 @@ export default props => (
         {props.clickable && <button onclick={props.onclick}>Click me</button>}
     </div>
 )
-```
-
-## Set up
-
-Install it with:
-
-```
-npm i hyperapp-jsx-pragma
-```
-
-There is a peer dependency on hyperapp > 2.0.8 so make sure that is installed as well
-
-You may need to set the pragma in your `.babelrc`:
-
-```
-{
-  "plugins": [
-    [
-      "@babel/plugin-transform-react-jsx",
-      {
-          "pragma": "h"
-      }
-    ]
-  ]
-}
-```
-
-
-Fragments (`<>...</>`) are not supported and I am not planning on supporting any future JSX features.
