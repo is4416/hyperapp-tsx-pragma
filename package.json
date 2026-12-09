@@ -1,12 +1,18 @@
 {
-    "name": "hyperapp-jsx-pragma",
-    "version": "1.2.0",
-    "description": "Pragma for using jsx with hyperapp",
+    "name": "hyperapp-tsx-pragma",
+    "version": "1.0.0",
+    "description": "Pragma for using tsx with hyperapp",
     "main": "index.js",
     "module": "index.js",
     "types": "index.d.ts",
     "type": "module",
     "unpkg": "dist.js",
+    "files": [
+        "index.js",
+        "index.d.ts",
+        "jsx-runtime",
+        "dist.js"
+    ],
     "scripts": {
         "build": "rollup index.js --no-strict -f es --external hyperapp | terser -m -c --toplevel | sed \"s/hyperapp/https:\\/\\/unpkg.com\\/hyperapp/g\" > dist.js",
         "test": "c8 twist test.js"
@@ -21,8 +27,13 @@
         "terser": "^5.5.1",
         "twist": "*"
     },
-    "bugs": {
-        "url": "https://github.com/zaceno/hyperapp-jsx-pragma/issues"
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/is4416/hyperapp-tsx-pragma.git"
     },
-    "homepage": "https://github.com/zaceno/hyperapp-jsx-pragma#readme"
+    "bugs": {
+        "url": "https://github.com/is4416/hyperapp-tsx-pragma/issues"
+    },
+    "homepage": "https://github.com/is4416/hyperapp-tsx-pragma#readme",
+    "license": "MIT"
 }
