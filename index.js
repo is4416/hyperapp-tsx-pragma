@@ -22,14 +22,13 @@ function toText(child) {
 // オブジェクトがVNodeか判定
 // _VNode: boolean は罠なので使えない
 function isVNode(child) {
-	return child !== null &&
-		typeof child === "object" &&
-		"tag"      in child &&
+	if (child === null || typeof child !== "object") return false
+	if (typeof child.tag === "function" && "memo" in child) return true
+	return "tag"      in child &&
 		"props"    in child &&
 		"key"      in child &&
 		"children" in child &&
 		"node"     in child
-}
 
 /*
 export default (type, props, ...children) =>
