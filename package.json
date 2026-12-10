@@ -1,6 +1,6 @@
 {
     "name": "hyperapp-tsx-pragma",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Pragma for using tsx with hyperapp",
     "main": "index.js",
     "module": "index.js",
