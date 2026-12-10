@@ -29,6 +29,7 @@ function isVNode(child) {
 		"key"      in child &&
 		"children" in child &&
 		"node"     in child
+}
 
 /*
 export default (type, props, ...children) =>
