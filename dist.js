@@ -1,1 +1,1 @@
-import{h as n,text as r}from"https://unpkg.com/hyperapp";function t(n,r=[]){return n.forEach((n=>{Array.isArray(n)?t(n,r):r.push(n)})),r}export default(e,o,...i)=>"function"==typeof e?e(o,t(i)):n(e,o||{},t(i).map((n=>null==n||"boolean"==typeof n||function(n){return null!==n&&"object"==typeof n&&"tag"in n&&"props"in n&&"key"in n&&"children"in n&&"node"in n}(n)?n:function(n){try{return r("object"==typeof n?JSON.stringify(n):n)}catch{return r("[Unserializable Object]")}}(n))));
+
